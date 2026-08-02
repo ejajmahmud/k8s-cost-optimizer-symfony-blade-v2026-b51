@@ -1,0 +1,8 @@
+{
+  "name": "enterprise/k8s-cost-optimizer-symfony-blade-v2026-b51",
+  "description": "Kubernetes Multi-Cloud Cost Optimization Engine - PHP / Symfony 7 & Twig/Blade Templates",
+  "type": "project",
+  "require": {
+    "php": "^8.2"
+  }
+}
